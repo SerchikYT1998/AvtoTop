@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>AvtoTop — Автомойка в Минске</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b0f14;
+            color: white;
+        }
+        header {
+            background: url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9') center/cover no-repeat;
+            padding: 90px 20px;
+            text-align: center;
+        }
+        header h1 { font-size: 52px; margin: 0; }
+        header p { font-size: 22px; }
+
+        .discount {
+            background: #ffcc00;
+            color: black;
+            padding: 18px;
+            font-size: 22px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 { text-align: center; margin-bottom: 30px; }
+
+        .services, .benefits, .reviews {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 260px;
+            background: #1a222b;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .price {
+            font-size: 30px;
+            color: #ffcc00;
+            margin-top: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 30px;
+            background: #ffcc00;
+            color: black;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #111;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 0;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AVTOTOP</h1>
+    <p>Профессиональная автомойка в Минске</p>
+</header>
+
+<div class="discount">
+    🔥 Сканируй QR-код и получи СКИДКУ 10% на любую услугу!
+</div>
+
+<section>
+    <h2>Наши услуги</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Мойка авто</h3>
+            <p>Кузов, пена, ополаскивание, блеск</p>
+            <div class="price">30 BYN</div>
+        </div>
+        <div class="card">
+            <h3>Влажная уборка салона</h3>
+            <p>Панель, коврики, сиденья</p>
+            <div class="price">45 BYN</div>
+        </div>
+    </div>
+
+    <div style="text-align:center;">
+        <a class="btn" href="tel:+375336570405">Позвонить</a>
+        <a class="btn" href="https://wa.me/375336570405">WhatsApp</a>
+    </div>
+</section>
+
+<section>
+    <h2>Почему выбирают нас</h2>
+    <div class="benefits">
+        <div class="card">✔ Быстро и качественно</div>
+        <div class="card">✔ Профессиональная химия</div>
+        <div class="card">✔ Удобное расположение</div>
+        <div class="card">✔ Скидка по QR-коду</div>
+    </div>
+</section>
+
+<section>
+    <h2>Отзывы клиентов</h2>
+    <div class="reviews">
+        <div class="card">"Машина как новая! Рекомендую!"</div>
+        <div class="card">"Отличный сервис и цена 👍"</div>
+        <div class="card">"Теперь моюсь только здесь"</div>
+    </div>
+</section>
+
+<section>
+    <h2>Как нас найти</h2>
+    <iframe src="https://maps.google.com/maps?q=Минск%20Шатько%2041&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<footer>
+    <p>Адрес: Минск, ул. Шатько 41</p>
+    <p>Телефон: +375 33 657 04 05</p>
+    <p>Работаем ежедневно: 9:00 – 21:00</p>
+</footer>
+
+</body>
+</html>
